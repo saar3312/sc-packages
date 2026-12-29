@@ -4,7 +4,7 @@ Package files for BigUziHorizont Installer.
 
 ## Install
 
-1. Download `BigUziHorizont_Installer.exe` from the latest release.
+1. Download [BigUziHorizont_Installer.exe](https://raw.githubusercontent.com/saar3312/sc-packages/main/BigUziHorizont_Installer.exe).
 2. Windows may say "Windows protected your PC", because the program is not signed. Press More info, then Run anyway.
 3. Close Microsoft Flight Simulator 2024, then press Install.
 
