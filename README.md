@@ -1,3 +1,20 @@
 # sc-packages
 
-Package files.
+Package files for BigUziHorizont Installer.
+
+## Install
+
+1. Download `BigUziHorizont_Installer.exe` from the latest release.
+2. Windows may say "Windows protected your PC", because the program is not signed. Press More info, then Run anyway.
+3. Close Microsoft Flight Simulator 2024, then press Install.
+
+Remove any other KPIT scenery from the Community folder first.
+
+## Notes
+
+Fan-made scenery for flight simulation only. Not for real navigation. Not connected to the airport, any airline or any shop.
+
+## Credits
+
+- Taxiway sign positions and texts come from X-Plane Scenery Gateway scenery 108724 for KPIT (GPL). The data used is in `data/taxi-signs.txt`.
+- Terrain and building heights come from USGS 3D Elevation Program data (public domain).

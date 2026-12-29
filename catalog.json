@@ -1,0 +1,21 @@
+{
+ "app": {
+  "version": "1.0.0",
+  "url": "https://github.com/saar3312/sc-packages/releases/download/v0.9.1/BigUziHorizont_Installer.exe",
+  "sha256": "d68e413f68e5536633752aad9e9960904b9cdb1ed7364304448a49ea6bf267c1",
+  "size": 8510976
+ },
+ "projects": [
+  {
+   "id": "kpit",
+   "name": "Pittsburgh Intl Airport",
+   "sub": "KPIT, for Microsoft Flight Simulator 2024",
+   "folder": "saar-kpit-pittsburgh",
+   "notes": "First test version. Still to come: moving jetway hoods, GSX set up at every gate, the D gates terrace.",
+   "version": "0.9.1",
+   "url": "https://github.com/saar3312/sc-packages/releases/download/v0.9.1/pit-0.9.1.zip",
+   "sha256": "421dfd7ad88214104747cf6e402fd7977a9fe9c765bdac533ece18b2e47978fa",
+   "size": 115538961
+  }
+ ]
+}
