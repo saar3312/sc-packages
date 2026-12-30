@@ -1,9 +1,9 @@
 {
  "app": {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "url": "https://raw.githubusercontent.com/saar3312/sc-packages/main/BigUziHorizont_Installer.exe",
-  "sha256": "68c4b33cdfa86af7742c0deb0f5f78b276f94c45eab9c047021dd9f227ebe74f",
-  "size": 8262656
+  "sha256": "eef879144cf285d811db16b221268696b755f65051fdbb6e0dd6afafcecf0484",
+  "size": 8267776
  },
  "projects": [
   {
@@ -11,12 +11,13 @@
    "name": "Pittsburgh Intl Airport",
    "sub": "KPIT, for Microsoft Flight Simulator 2024",
    "folder": "saar-kpit-pittsburgh",
-   "notes": "Jetway hoods lie back when parked and swing down on to the plane when docked. Exit signs B5 to B8 off 10L/28R corrected. The step in the ground at 28C is gone.",
-   "version": "0.9.2",
-   "url": "https://raw.githubusercontent.com/saar3312/sc-packages/main/files/pit-0.9.2.zip",
-   "sha256": "96be1d0ed57f6b122ab9e0984a0fe5641a712406863abba3a5cd3b71bcb713ad",
-   "size": 115538746,
-   "parts": 3
+   "notes": "Real gate paint at all 55 gates, measured off overhead photos. GSX Pro profile for every gate, put in place for you.",
+   "version": "0.9.3",
+   "url": "https://raw.githubusercontent.com/saar3312/sc-packages/main/files/pit-0.9.3.zip",
+   "sha256": "1e35e1c740e4170678305fea94923ceb9707d3e67233e6a79684bc522f066650",
+   "size": 115113281,
+   "parts": 3,
+   "gsx": "scenery/saar/kpit/kpit-biguzihorizont.ini"
   }
  ]
 }
