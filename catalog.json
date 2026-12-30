@@ -11,11 +11,11 @@
    "name": "Pittsburgh Intl Airport",
    "sub": "KPIT, for Microsoft Flight Simulator 2024",
    "folder": "saar-kpit-pittsburgh",
-   "notes": "Real gate paint at all 55 gates, measured off overhead photos. GSX Pro profile for every gate, put in place for you.",
-   "version": "0.9.3",
-   "url": "https://raw.githubusercontent.com/saar3312/sc-packages/main/files/pit-0.9.3.zip",
-   "sha256": "1e35e1c740e4170678305fea94923ceb9707d3e67233e6a79684bc522f066650",
-   "size": 115113281,
+   "notes": "Every stop line redrawn at all 55 gates, with labels and the red boxes on the B gates. Jetways keep their detail from far away. Ground fixed under the Air National Guard ramp and on taxiway N.",
+   "version": "0.9.4",
+   "url": "https://raw.githubusercontent.com/saar3312/sc-packages/main/files/pit-0.9.4.zip",
+   "sha256": "99833fca51c8c9af5519551c667e7bd1c46edb8a51b58b98c7128ae43e6e6e9e",
+   "size": 115296833,
    "parts": 3,
    "gsx": "scenery/saar/kpit/kpit-biguzihorizont.ini"
   }
