@@ -11,11 +11,11 @@
    "name": "Pittsburgh Intl Airport",
    "sub": "KPIT, for Microsoft Flight Simulator 2024",
    "folder": "saar-kpit-pittsburgh",
-   "notes": "True elevation: the terminal, gates, garage and curb roads now stand on their real ground, so the airport reads its correct height. Taxiways by the terminal are no longer too steep. Smooth banks around runway 10L/28R.",
-   "version": "0.9.6",
-   "url": "https://raw.githubusercontent.com/saar3312/sc-packages/main/files/pit-0.9.6.zip",
-   "sha256": "f2ddc9c78261d65f5c164ce7d74a71eb980927675c0ad026ad4847ae30ea2a4f",
-   "size": 115652687,
+   "notes": "New FBO: the Atlantic Aviation terminal with its glass arch, covered entrance and both hangars, from laser scan heights, with ramp spots in front. Includes the true elevation from 0.9.6.",
+   "version": "0.9.7",
+   "url": "https://raw.githubusercontent.com/saar3312/sc-packages/main/files/pit-0.9.7.zip",
+   "sha256": "3eaa34cb5040c3ef8fb8121efec6f60222b780e0a8c7986bbca334a05906c128",
+   "size": 115861861,
    "parts": 3,
    "gsx": "scenery/saar/kpit/kpit-biguzihorizont.ini"
   }
