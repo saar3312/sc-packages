@@ -12,7 +12,7 @@ Remove any other KPIT scenery from the Community folder first.
 
 ## Without the installer
 
-Download [KPIT-drag-into-Community.7z](https://raw.githubusercontent.com/saar3312/sc-packages/main/files/KPIT-drag-into-Community.7z), open it (Windows 11 can, or use 7-Zip) and drag the folder `saar-kpit-pittsburgh` into your MSFS 2024 Community folder. The GSX profile is inside, next to the airport file. If GSX does not pick it up, copy `scenery/saar/kpit/kpit-biguzihorizont.ini` to `%APPDATA%\Virtuali\GSX\MSFS`.
+Download [part 1](https://raw.githubusercontent.com/saar3312/sc-packages/main/files/KPIT-drag-into-Community-part1.7z) and [part 2](https://raw.githubusercontent.com/saar3312/sc-packages/main/files/KPIT-drag-into-Community-part2.7z), open them (Windows 11 can, or use 7-Zip) and drag the folder `saar-kpit-pittsburgh` from both into your MSFS 2024 Community folder. You need both parts. The GSX profile is inside, next to the airport file. If GSX does not pick it up, copy `scenery/saar/kpit/kpit-biguzihorizont.ini` to `%APPDATA%\Virtuali\GSX\MSFS`.
 
 ## Notes
 
