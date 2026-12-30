@@ -16,5 +16,5 @@ Fan-made scenery for flight simulation only. Not for real navigation. Not connec
 
 ## Credits
 
-- Taxiway sign positions and texts come from X-Plane Scenery Gateway scenery 108724 for KPIT (GPL). The data used is in `data/taxi-signs.txt`.
+- Taxiway sign positions and texts come from X-Plane Scenery Gateway scenery 108724 for KPIT (GPL). The data used is in `data/taxi-signs.txt`; the exits off 10L/28R were renamed to match the FAA diagram.
 - Terrain and building heights come from USGS 3D Elevation Program data (public domain).
