@@ -14,8 +14,8 @@
    "notes": "v1 RELEASED with new GSX Profile! Planes start and stop right on the bar at every gate, plus the D gate terrace, modeled cars and sharper signs.",
    "version": "1.0.0",
    "url": "https://raw.githubusercontent.com/saar3312/sc-packages/main/files/pit-1.0.0.zip",
-   "sha256": "53b930bdde7c0eb8fcd79a6831bb354e7e04c25c25cea6be1a930c662004ce75",
-   "size": 134970802,
+   "sha256": "f92d90f5e5bc5b01906ff6e62f3b6960514bde07bf3d4c7695a94802de698294",
+   "size": 134970810,
    "parts": 4,
    "gsx": "scenery/saar/kpit/kpit-biguzihorizont.ini"
   }
