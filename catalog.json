@@ -11,11 +11,11 @@
    "name": "Pittsburgh Intl Airport",
    "sub": "KPIT, for Microsoft Flight Simulator 2024",
    "folder": "saar-kpit-pittsburgh",
-   "notes": "Closed the gap in the wall under the gate windows, and jetways at A6, B1, B4, B5 and B9 park closer to the front door for AI traffic.",
+   "notes": "Fixed the cliffs past runways 32 and 28L, real hills around the airport, and the gap under the gate windows.",
    "version": "1.0.1",
    "url": "https://raw.githubusercontent.com/saar3312/sc-packages/main/files/pit-1.0.1.zip",
-   "sha256": "13963f83a40026c4dacbac37854ce1f9ed02a47099afca1d60c513d86449d6fc",
-   "size": 135014023,
+   "sha256": "119231523763cb4753209d73d3f54b624bdf6d082119b6f2f5b5f6d72a8ca19b",
+   "size": 135255468,
    "parts": 4,
    "gsx": "scenery/saar/kpit/kpit-biguzihorizont.ini"
   }
