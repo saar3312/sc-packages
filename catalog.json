@@ -11,11 +11,11 @@
    "name": "Pittsburgh Intl Airport",
    "sub": "KPIT, for Microsoft Flight Simulator 2024",
    "folder": "saar-kpit-pittsburgh",
-   "notes": "Fixed the cliffs past runways 32 and 28L, real hills around the airport, and the gap under the gate windows.",
+   "notes": "28R corner rebuilt, all blast pads fixed, ground heights smoothed, hold lines and gates redone, and the cliffs past runways 32 and 28L are gone.",
    "version": "1.0.1",
    "url": "https://raw.githubusercontent.com/saar3312/sc-packages/main/files/pit-1.0.1.zip",
-   "sha256": "119231523763cb4753209d73d3f54b624bdf6d082119b6f2f5b5f6d72a8ca19b",
-   "size": 135255468,
+   "sha256": "b918a90332994607d634bcd7e9ed626ea060ed3cb3cace715a0038bd378e64dc",
+   "size": 141114537,
    "parts": 4,
    "gsx": "scenery/saar/kpit/kpit-biguzihorizont.ini"
   }
