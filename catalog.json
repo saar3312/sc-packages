@@ -11,11 +11,11 @@
    "name": "Pittsburgh Intl Airport",
    "sub": "KPIT, for Microsoft Flight Simulator 2024",
    "folder": "saar-kpit-pittsburgh",
-   "notes": "The Ramp Update: real taxi lines and gate paint, new jetway look, cargo buildings redone, signs fixed, 28R corner rebuilt and ground heights smoothed.",
-   "version": "1.1.0",
-   "url": "https://raw.githubusercontent.com/saar3312/sc-packages/main/files/pit-1.1.0.zip",
-   "sha256": "c462fbf289ea438ceaefc531b5eac6353c500a99b31f9fcbce8e0db8cdd61519",
-   "size": 144425733,
+   "notes": "New departures curb, the T. rex inside Door 8, asphalt yards by the terminal, and the central airside building lined up with the concourses.",
+   "version": "1.1.1",
+   "url": "https://raw.githubusercontent.com/saar3312/sc-packages/main/files/pit-1.1.1.zip",
+   "sha256": "07f1a6dd78026dfdf6765b938134bf48b8ffa271fddad58237f101fb21b8a204",
+   "size": 146893246,
    "parts": 4,
    "gsx": "scenery/saar/kpit/kpit-biguzihorizont.ini"
   }
